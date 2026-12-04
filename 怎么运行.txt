@@ -1,0 +1,36 @@
+【每天怎么写代码、怎么跑】忘了就打开这个文件
+
+
+第 1 步
+    打开文件夹  D:\work\robot-sim
+    双击 start.bat
+    出来一个黑窗口，最后一行应该是：
+        (robot) D:\work\robot-sim>
+
+第 2 步
+    在黑窗口里敲这一行，回车：
+        notepad exercises\d02_ex01_types.py
+    记事本弹出来，里面已经有三行注释，往下接着写代码
+
+第 3 步
+    写完按 Ctrl+S 保存，再关掉记事本
+
+第 4 步
+    回到黑窗口，敲这一行，回车：
+        python exercises\d02_ex01_types.py
+    屏幕上出来的字，就是你的程序跑出来的结果
+
+
+三个记号，认这三个就够
+    (robot)   说明在对的环境里。没有它就敲 conda activate robot
+    notepad   打开文件来写
+    python    运行文件。前面这个 python 不能省
+
+
+改了代码想重跑
+    改一行 -> Ctrl+S -> 按 ↑ 方向键 -> 回车
+    必须先保存，不保存重跑的还是旧代码
+
+
+想写新的一题
+    把上面第 2、4 步里的文件名换掉，例如 exercises\d02_ex02_arith.py
