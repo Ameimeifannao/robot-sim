@@ -24,7 +24,7 @@ print(f"{a:.2f}")
 b = 15
 print(type(b))
 c = str(b)
-print(f"我今年"+c+"岁了")
+print("我今年"+c+"岁了")
 
 
 # ---- 4 ----
